@@ -68,7 +68,7 @@ El directorio `shared` se utiliza para componentes y servicios reutilizables en 
 
 #### Hospedaje Module
 
-- **Ubicación**: `hospedaje-module`
+- **Ubicación**: `feature/hospedaje-module`
 - **Descripción**: Contiene componentes relacionados con el detalle y administración de hospedajes.
 - **Componentes**:
   - **carrito**: Carrito de reservas.
@@ -79,6 +79,16 @@ El directorio `shared` se utiliza para componentes y servicios reutilizables en 
   - `hospedaje.module.ts`: Configuración del módulo.
   - `hospedaje-routing.module.ts`: Rutas específicas para la funcionalidad `hospedaje`.
 
+#### Usuario Module
+- **Ubicación**: `feature/usuario-module`
+- **Descripción**: El módulo usuario-module se encarga de la gestión de todas las funcionalidades relacionadas con los usuarios. Incluye componentes y rutas específicos para el perfil de usuario y cualquier otra funcionalidad asociada.
+- **Componentes**:
+  - **perfil-usuario**: Es el componente encargado de mostrar los datos del usuario (información de contacto, reservas, alojamientos cargados, foto de perfil).
+  
+- **Archivos clave**:
+  - `usuario-routing.module.ts`: Define las rutas específicas para el módulo de usuario.
+  - `usuario.module.ts`: Módulo principal de usuario, donde se importan los componentes y servicios relevantes.
+
 ---
 
 ### Rutas y Guardias
@@ -88,6 +98,31 @@ La aplicación utiliza rutas protegidas con **Guards** para asegurar que solo lo
 - **AuthGuard**: Protección de rutas para `perfil` y `hospedajes`. Se asegura de que el usuario esté autenticado antes de permitirle el acceso.
 - **Lazy Loading**: Los módulos se cargan de forma diferida para optimizar el rendimiento de la aplicación.
 
+**Ejemplo de rutas protegidas y lazy loading:**
+
+```typescript
+const routes: Routes = [
+  //Ruta por defecto para cargar el modulo de home
+  {
+    path: '',
+    loadChildren: () => import('./feature/home/home.module').then(m => m.HomeModule)  // Carga diferida de HomeModule
+  },
+  //Ruta temporal para cargar el modulo de hospedaje
+  {
+    path: 'hospedaje',
+    loadChildren: () => import('./feature/hospedaje-module/hospedaje.module').then(m => m.HospedajeModule),
+    canLoad: [authGuard]  // Protege la carga del módulo
+  },
+  
+  //Ruta temporal para cargar el perfil del usuario
+  {
+    path: 'perfil-usuario',
+    loadChildren: () => import('./feature/usuario-module/usuario.module').then(m => m.UsuarioModule),
+    canLoad: [authGuard]  // Protege la carga del módulo
+  },
+
+
+```
 ---
 
 ### Configuración de Firebase
