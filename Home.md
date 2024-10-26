@@ -1,7 +1,3 @@
-# Wiki de TrooperStay
-
-# Documentación del Proyecto
-
 ## Índice
 
 1. [Descripción General](#descripción-general)
