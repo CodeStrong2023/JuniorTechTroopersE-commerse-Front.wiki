@@ -1,14 +1,23 @@
 # Wiki de TrooperStay
 
+# Documentación del Proyecto
+
 ## Índice
 
-1. [Introducción](#introducción)
-2. [Instalación y Configuración](#instalación-y-configuración)
+1. [Descripción General](#descripción-general)
+2. [Tecnologías Usadas](#tecnologías-usadas)
 3. [Estructura del Proyecto](#estructura-del-proyecto)
-4. [Módulos y Componentes Clave](#módulos-y-componentes-clave)
-5. [Navegación y Rutas](#navegación-y-rutas)
-6. [Servicios y API](#servicios-y-api)
-7. [Firebase](#firebase)
-8. [Estilos y Animaciones](#estilos-y-animaciones)
-9. [Pruebas y Validación](#pruebas-y-validación)
-10. [Despliegue y Mantenimiento](#despliegue-y-mantenimiento)
+   - [Core](#core)
+   - [Feature](#feature)
+   - [Shared](#shared)
+4. [Módulos Principales](#módulos-principales)
+   - [Core Module](#core-module)
+   - [Feature Module](#feature-module)
+   - [Hospedaje Module](#hospedaje-module)
+5. [Rutas y Guardias](#rutas-y-guardias)
+6. [Configuración de Firebase](#configuración-de-firebase)
+7. [Servicios](#servicios)
+8. [API Externa](#api-externa)
+9. [Deploy con Firebase Hosting](#deploy-con-firebase-hosting)
+
+
