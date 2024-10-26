@@ -1,13 +1,14 @@
 # Wiki de TrooperStay
 
-Índice
-[Introducción](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#introducci%C3%B3n)
-[Instalación y Configuración](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#instalaci%C3%B3n-y-configuraci%C3%B3n)
-[Estructura del Proyecto](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#estructura-del-proyecto)
-[Módulos y Componentes Clave](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#m%C3%B3dulos-y-componentes-clave)
-[Navegación y Rutas](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#navegaci%C3%B3n-y-rutas)
-[Servicios y API](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#servicios-y-api)
-[Firebase](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#firebase)
-[Estilos y Animaciones](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#estilos-y-animaciones)
-[Pruebas y Validación](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#pruebas-y-validaci%C3%B3n)
-[Despliegue y Mantenimiento](https://github.com/CodeStrong2023/JuniorTechTroopersE-commerse-Front/wiki/_new#despliegue-y-mantenimiento)
+## Índice
+
+1. [Introducción](#introducción)
+2. [Instalación y Configuración](#instalación-y-configuración)
+3. [Estructura del Proyecto](#estructura-del-proyecto)
+4. [Módulos y Componentes Clave](#módulos-y-componentes-clave)
+5. [Navegación y Rutas](#navegación-y-rutas)
+6. [Servicios y API](#servicios-y-api)
+7. [Firebase](#firebase)
+8. [Estilos y Animaciones](#estilos-y-animaciones)
+9. [Pruebas y Validación](#pruebas-y-validación)
+10. [Despliegue y Mantenimiento](#despliegue-y-mantenimiento)
