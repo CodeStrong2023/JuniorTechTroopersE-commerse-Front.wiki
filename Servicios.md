@@ -93,10 +93,9 @@ export class AuthService {
   }
 }
 ```
-```
-HomeService
-typescript
-Copiar código
+#### HomeService
+```typescript
+
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
@@ -116,9 +115,10 @@ export class HomeService {
   }
 }
 ```
-```
+#### HospedajeService
+```TypeScript
 
-HospedajeService
+
 
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable } from '@angular/core';
@@ -194,9 +194,12 @@ export class HospedajeService {
   }
 }
 ```
-```
 
-ImagesService
+#### ImagesService
+```TypeScript
+
+
+
 
 import { Injectable } from '@angular/core';
 import { getDownloadURL, ref, uploadBytesResumable } from 'firebase/storage';
@@ -228,9 +231,8 @@ export class ImagesService {
   }
 }
 ```
-```
-
-FiltroService
+#### FiltroService
+```TypeScript
 
 
 import { Injectable } from '@angular/core';
