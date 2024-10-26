@@ -1,10 +1,7 @@
 ---
 
 ## Junior Tech Troopers 🌍
-
-[Contacta con nosotros](https://juniortechtroopers.com.ar/contacto) | 
-[Sobre nosotros](https://juniortechtroopers.com.ar/acerca) | 
-[Términos y Condiciones](#) | 
+ 
 
 ---
 
